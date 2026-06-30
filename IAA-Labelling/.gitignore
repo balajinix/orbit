@@ -1,0 +1,13 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.streamlit/
+.DS_Store
+
+# human-vs-judge: held-out judge verdicts (maintainer-only; regenerable; keep grading blind)
+judge_verdicts_heldout.json
+judge_scores.json

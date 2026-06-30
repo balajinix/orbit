@@ -1,0 +1,13 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.DS_Store
+*.sqlite3
+
+# maintainer-only / blindness-breaking artifacts (never publish)
+IAA-Labelling/judge_verdicts_heldout.json
+IAA-Labelling/judge_scores.json
